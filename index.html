@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Gamer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Portal Gamer</h1>
+        <p>Portal Gamer es un sitio interactivo dedicado a los videojuegos, donde los usuarios pueden explorar información sobre
+             distintos títulos, descubrir sus características principales y gestionar su propia lista de juegos de manera 
+             dinámica. La página combina contenido visual atractivo con funcionalidades de JavaScript que permiten mostrar, 
+             ocultar y modificar información en tiempo real, brindando una experiencia entretenida y educativa para los fanáticos
+            de los videojuegos.</p>
+
+        <button id="reloadPage">Recargar Página</button>
+    </header>
+
+    <main>
+        <div id="games-container">
+            <div class="game">
+                <h2>Resident Evil 1</h2>
+                <p class="info">Es un videojuego de acción y aventura de terror y supervivencia desarrollado y publicado por Capcom 
+                    para la PlayStation. Es el primer juego de la franquicia Resident Evil de Capcom. Ambientado en la región 
+                    montañosa ficticia de Arklay en el Medio Oeste, los jugadores controlan a Chris Redfield y Jill Valentine, 
+                    miembros del grupo de trabajo de élite S.T.A.R.S., que deben escapar de una mansión infestada de zombis y 
+                    otros monstruos.</p>
+            </div>
+            <div class="game">
+                <h2>Resident Evil 2</h2>
+                <p class="info">Es un videojuego de terror y supervivencia de disparos desarrollado y publicado por Capcom para 
+                    la PlayStation. Capcom anunció al mismo tiempo la versión para Sega Saturn. Debido a los atrasos en su desarrollo 
+                y en las dificultades técnicas para lanzar ambas versiones, la conversión a Saturn se canceló para ser anunciada en 
+                Dreamcast meses después.</p>
+            </div>
+            <div class="game">
+                <h2>Resident Evil 3</h2>
+                <p class="info">Es un videojuego de terror de supervivencia de 1999 desarrollado y publicado por Capcom , originalmente 
+                    para PlayStation . Es el tercer juego de la serie Resident Evil y se desarrolla casi simultáneamente con los eventos 
+                    de Resident Evil 2. El jugador debe controlar a la exagente de élite Jill Valentine mientras escapa de Raccoon City, 
+                    invadida por zombis. El juego utiliza el mismo motor que sus predecesores y presenta modelos 3D sobre fondos prerrenderizados 
+                    con ángulos de cámara fijos. Las decisiones que se toman a lo largo del juego influyen en el desarrollo de la historia y 
+                    el final que se alcanza.</p>
+            </div>
+            <div class="game">
+                <h2>Resident Evil 4</h2>
+                <p class="info">Es un videojuego de acción-aventura de disparos en tercera persona de terror y supervivencia desarrollado y
+                     publicado por Capcom para la GameCube. Los jugadores controlan al agente especial Leon S. Kennedy en una misión para
+                      rescatar a la hija del presidente estadounidense, Ashley Graham, que ha sido secuestrada por una secta religiosa en
+                       el rural de España. Leon lucha contra hordas de enemigos infectados por un parásito que controla la mente y se reúne 
+                       con la espía Ada Wong.</p>
+            </div>
+            <div class="game">
+                <h2>Resident Evil 5</h2>
+                <p class="info">Es un videojuego de terror y de acción-aventura de disparos en tercera persona desarrollado y publicado 
+                    por Capcom. Es una entrega de la serie Resident Evil y se lanzó para las consolas PlayStation 3 y Xbox 360 en marzo
+                     de 2009 y para Windows en septiembre de 2009. Se relanzó para PlayStation 4 y Xbox One en junio de 2016. La trama 
+                     involucra una investigación de una amenaza terrorista por parte de los agentes Chris Redfield y Sheva Alomar de la
+                      Bioterrorism Security Assessment Alliance (Alianza de Evaluación de Seguridad del Bioterrorismo en español 
+                      traducido) en Kijuju, una región ficticia de África Occidental. Chris descubre que debe enfrentarse a su pasado 
+                      en la forma de un viejo enemigo, Albert Wesker, y su expareja, Jill Valentine.</p>
+            </div>
+            <div class="game">
+                <h2>Resident Evil 6</h2>
+                <p class="info">Es unvideojuego de disparos en tercera persona de 2012 desarrollado y publicado por Capcom . Resident Evil 6,
+                     una entrega importante de la serie Resident Evil , se lanzó para PlayStation 3 y Xbox 360 en octubre de 2012 y para 
+                     Windows en marzo de 2013. Se relanzó con todo el contenido descargable para PlayStation 4 y Xbox One en marzo de 2016 y 
+                     para Nintendo Switch en octubre de 2019. Los jugadores controlan a Leon S. Kennedy , Chris Redfield , Jake Muller y 
+                     Ada Wong mientras se enfrentan a la fuerza detrás de un ataque bioterrorista mundial. La historia se centra en sus cuatro 
+                     campañas entrelazadas, y cada campaña presenta un estilo único tanto en tono como en jugabilidad.</p>
+            </div>
+        </div>
+
+        <div id="controls">
+            <input type="text" id="newGameName" placeholder="Nombre del nuevo juego">
+            <button id="addGame">Agregar Juego</button>
+            <button id="removeGame">Eliminar Último Juego</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
